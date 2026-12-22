@@ -83,7 +83,8 @@
     "https://alphahome31.al/property/jepet-me-qera-apartament-21-ne-vlore-2": "Jepet me qera apartament 2+1 ne Vlore",
     "https://alphahome31.al/property/jepet-me-qera-magazine-ne-novosel-vlore": "Jepet me qera magazine ne Novosel ,Vlore",
     "https://alphahome31.al/property/apartament-me-qera-3": "Apartament me qera",
-    "https://alphahome31.al/property/shtepi-private-dykateshe-me-qera": "Shtepi private dykateshe me qera"
+    "https://alphahome31.al/property/shtepi-private-dykateshe-me-qera": "Shtepi private dykateshe me qera",
+    "https://alphahome31.al/property/jepet-me-qera-apartament-11-te-vilat-qeveritare-ne-vlore": "Jepet me qera apartament 1+1 te vilat qeveritare ne Vlore"
   },
   "sunnyhome": {
     "https://sunnyhome.al/en/property": "Properties",
@@ -138,14 +139,13 @@
     "https://futurehome.al/property/8699585/qera-apartament-2-1-2-lungomare-vlore-rv77419.html": "Qira RV77419 Qera  , Apartament 2+1+2 ,Lungomare ,Vlorë. 550 € /muaj 2 2 125 m 2 Vlore, Albania 43"
   },
   "century21vlore": {
-    "https://www.century21albania.com/en/property/6302631/apartment-2-1-for-rent-in-lungomare-aulona157313.html": "Rent aulona157313 38 APARTMENT 2+1 FOR RENT, IN LUNGOMARE! Lungomare, Vlorë 90 m 2 2 Apartment 500 € /month",
-    "https://www.century21albania.com/en/property/6297159/for-rent-2-1-apartment-albano-romina-vlore-aurea157182.html": "Rent Aurea157182 59 FOR RENT 2+1 APARTMENT – ALBANO & ROMINA, VLORË Albano dhe Romina, Vlorë 90 m 2 2 Apartment 650 € /month",
-    "https://www.century21albania.com/en/property/6297137/for-rent-modern-1-1-apartment-albano-romina-vlore-aurea157180.html": "Rent Aurea157180 55 FOR RENT MODERN 1+1 APARTMENT – ALBANO & ROMINA, VLORË Albano dhe Romina, Vlorë 70 m 2 1 Apartment 500 € /month",
-    "https://www.century21albania.com/en/property/6289840/1-1-apartment-for-rent-with-full-sea-view-aulona156955.html": "Rent aulona156955 71 1+1 Apartment for Rent with Full Sea View Lungomare, Vlorë 80 m 2 1 Apartment 650 € /month",
-    "https://www.century21albania.com/en/property/6293956/modern-2-1-2-apartment-for-rent-in-uje-te-ftohte-vlore-coast157087.html": "Rent Coast157087 78 Modern 2+1+2 apartment for rent in Ujë të Ftohtë, Vlorë! Lungomare, Vlorë 125 m 2 1 Apartment 1,350 € /month"
+    "https://www.century21albania.com/en/property/6308493/for-rent-2-1-apartment-on-cipaj-street-vlora-aurea157475.html": "Rent Aurea157475 0 FOR RENT 2+1 APARTMENT ON ÇIPAJ STREET, VLORA! Ish Kombinati, Vlorë 110 m 2 2 Apartment 500 € /month 45,000 Lekë",
+    "https://www.century21albania.com/en/property/6302631/apartment-2-1-for-rent-in-lungomare-aulona157313.html": "Rent aulona157313 55 APARTMENT 2+1 FOR RENT, IN LUNGOMARE! Lungomare, Vlorë 90 m 2 2 Apartment 500 € /month",
+    "https://www.century21albania.com/en/property/6297159/for-rent-2-1-apartment-albano-romina-vlore-aurea157182.html": "Rent Aurea157182 73 FOR RENT 2+1 APARTMENT – ALBANO & ROMINA, VLORË Albano dhe Romina, Vlorë 90 m 2 2 Apartment 650 € /month",
+    "https://www.century21albania.com/en/property/6297137/for-rent-modern-1-1-apartment-albano-romina-vlore-aurea157180.html": "Rent Aurea157180 67 FOR RENT MODERN 1+1 APARTMENT – ALBANO & ROMINA, VLORË Albano dhe Romina, Vlorë 70 m 2 1 Apartment 500 € /month"
   },
   "_meta": {
-    "last_run": "2026-12-21T17:03:38Z",
+    "last_run": "2026-12-22T15:13:53Z",
     "site_labels": {
       "merrjep": "MerrJep.al",
       "duashpi": "DuaShpi.al",

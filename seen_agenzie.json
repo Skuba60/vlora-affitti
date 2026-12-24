@@ -83,7 +83,8 @@
     "https://alphahome31.al/property/jepet-me-qera-apartament-21-ne-vlore-2": "Jepet me qera apartament 2+1 ne Vlore",
     "https://alphahome31.al/property/jepet-me-qera-magazine-ne-novosel-vlore": "Jepet me qera magazine ne Novosel ,Vlore",
     "https://alphahome31.al/property/apartament-me-qera-3": "Apartament me qera",
-    "https://alphahome31.al/property/shtepi-private-dykateshe-me-qera": "Shtepi private dykateshe me qera"
+    "https://alphahome31.al/property/shtepi-private-dykateshe-me-qera": "Shtepi private dykateshe me qera",
+    "https://alphahome31.al/property/jepet-me-qera-3": "Eshtë e dhënë me qera ."
   },
   "sunnyhome": {
     "https://sunnyhome.al/en/property": "Properties",
@@ -146,7 +147,7 @@
     "https://www.century21albania.com/en/property/6308493/for-rent-2-1-apartment-on-cipaj-street-vlora-aurea157475.html": "Rent Aurea157475 33 FOR RENT 2+1 APARTMENT ON ÇIPAJ STREET, VLORA! Ish Kombinati, Vlorë 110 m 2 2 Apartment 500 € /month 45,000 Lekë"
   },
   "_meta": {
-    "last_run": "2026-12-23T15:03:38Z",
+    "last_run": "2026-12-24T15:00:20Z",
     "site_labels": {
       "merrjep": "MerrJep.al",
       "duashpi": "DuaShpi.al",
